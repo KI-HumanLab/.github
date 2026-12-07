@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Explore five anatomical views of the Synthetic Cerebral Arterial Trees (SCAT) atlas by André Brasil Vieira Wyzykowski and Elham Rostami.">
+  <title>SCAT cerebral arterial atlas · KI HumanLab</title>
+  <link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="header-inner">
+      <img src="../humanlab_karolinska_identity.svg" width="216" height="54" alt="HumanLab and Karolinska Institutet">
+      <a class="access-link" href="../">Academic access</a>
+    </div>
+  </header>
+
+  <main>
+    <header class="intro">
+      <h1>SCAT cerebral arterial atlas</h1>
+      <p>Five anatomical views of the Synthetic Cerebral Arterial Trees model, coloured by arterial territory.</p>
+      <p class="authors">André Brasil Vieira Wyzykowski and Elham Rostami</p>
+    </header>
+
+    <div class="atlas">
+      <section class="viewer" aria-label="Rendered atlas views">
+        <fieldset class="view-picker">
+          <legend>Anatomical view</legend>
+          <div class="view-options">
+            <label><input type="radio" id="view-anterior" name="view" checked><span>Anterior</span></label>
+            <label><input type="radio" id="view-lateral" name="view"><span>Lateral</span></label>
+            <label><input type="radio" id="view-superior" name="view"><span>Superior</span></label>
+            <label><input type="radio" id="view-basal" name="view"><span>Basal</span></label>
+            <label><input type="radio" id="view-posterior" name="view"><span>Posterior</span></label>
+          </div>
+        </fieldset>
+
+        <div class="views">
+          <figure class="anterior">
+            <img src="./views/anterior.webp" width="768" height="600" alt="SCAT cerebral arterial tree viewed from the front, with branches coloured by territory.">
+            <figcaption>Anterior view</figcaption>
+          </figure>
+          <figure class="lateral">
+            <img src="./views/lateral.webp" width="768" height="600" loading="lazy" alt="Profile view of the SCAT cerebral arterial tree, with branches coloured by territory.">
+            <figcaption>Lateral view</figcaption>
+          </figure>
+          <figure class="superior">
+            <img src="./views/superior.webp" width="768" height="600" loading="lazy" alt="SCAT cerebral arterial tree viewed from above, with branches coloured by territory.">
+            <figcaption>Superior view</figcaption>
+          </figure>
+          <figure class="basal">
+            <img src="./views/basal.webp" width="768" height="600" loading="lazy" alt="Oblique view from below the SCAT cerebral arterial tree, showing the basal vessels.">
+            <figcaption>Basal view</figcaption>
+          </figure>
+          <figure class="posterior">
+            <img src="./views/posterior.webp" width="768" height="600" loading="lazy" alt="SCAT cerebral arterial tree viewed from behind, with branches coloured by territory.">
+            <figcaption>Posterior view</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <aside class="reference" aria-label="Atlas reference">
+        <section aria-labelledby="territories-title">
+          <h2 id="territories-title">Arterial territories</h2>
+          <table>
+            <caption class="sr-only">Artery territories by colour, for the right and left sides of the model</caption>
+            <thead><tr><th scope="col">Artery</th><th scope="col">Right</th><th scope="col">Left</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Middle cerebral <small>MCA</small></th><td><span class="swatch r-mca" role="img" aria-label="Blue"></span></td><td><span class="swatch l-mca" role="img" aria-label="Sky blue"></span></td></tr>
+              <tr><th scope="row">Anterior cerebral <small>ACA</small></th><td><span class="swatch r-aca" role="img" aria-label="Crimson"></span></td><td><span class="swatch l-aca" role="img" aria-label="Pink"></span></td></tr>
+              <tr><th scope="row">Posterior cerebral <small>PCA</small></th><td><span class="swatch r-pca" role="img" aria-label="Violet"></span></td><td><span class="swatch l-pca" role="img" aria-label="Lavender"></span></td></tr>
+              <tr><th scope="row">Cerebellar</th><td><span class="swatch r-cerebellar" role="img" aria-label="Emerald green"></span></td><td><span class="swatch l-cerebellar" role="img" aria-label="Mint green"></span></td></tr>
+            </tbody>
+          </table>
+          <p class="basal-key"><span class="swatch basal-deep" role="img" aria-label="Amber"></span> Basal and deep vessels</p>
+        </section>
+        <section class="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Anatomical sources</h2>
+          <p>The parent arterial tracing comes from the Brain Vasculature Database (BraVa), described by <a href="https://doi.org/10.1016/j.neuroimage.2013.05.089">Wright et al. (2013)</a>. <a href="http://cng.gmu.edu/brava">http://cng.gmu.edu/brava</a></p>
+          <p>The reference angiogram comes from the <a href="https://www.nitrc.org/projects/icbmmra">ICBM Magnetic Resonance Angiography Atlas</a>.</p>
+        </section>
+      </aside>
+    </div>
+    <footer class="print-links">
+      <p>View the arterial atlas at <a href="https://ki-humanlab.github.io/.github/atlas/">https://ki-humanlab.github.io/.github/atlas/</a>.</p>
+      <p>Request academic access at <a href="https://ki-humanlab.github.io/.github/">https://ki-humanlab.github.io/.github/</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
